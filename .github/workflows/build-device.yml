@@ -71,7 +71,7 @@ jobs:
 
       - name: Build ESPHome firmware
         id: build
-        uses: esphome/build-action@v8.1.0
+        uses: esphome/build-action@v8.2.0
         with:
           yaml-file: ${{ steps.device.outputs.yaml_file }}
           version: ${{ inputs.esphome_version || '2026.9.0' }}
